@@ -1,0 +1,6 @@
+{
+  "name": "MathQuest",
+  "description": "A completely free, offline bilingual (Persian & English) gamified math learning game. Created by Fayaz Sakhavat (ساخته شده توسط فیاض سخاوت).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
